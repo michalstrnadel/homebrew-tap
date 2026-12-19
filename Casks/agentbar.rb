@@ -1,6 +1,6 @@
 cask "agentbar" do
-  version "1.71.0"
-  sha256 "367b4ddecf90d09e86743d77fe9b4f99fd8fd5961e5b9d81a1a4d480076ff3f9"
+  version "1.71.1"
+  sha256 "e0fe7c6a41a898a5acc4ff7bb275572deeef58c5d9b1c5246b66690aadddf617"
 
   url "https://github.com/michalstrnadel/AgentBar/releases/download/v#{version}/AgentBar.app.zip"
   name "AgentBar"
